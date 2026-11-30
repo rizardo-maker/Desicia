@@ -44,7 +44,9 @@
 }
 </style>
 <link rel="stylesheet" href="assets/diagrams/diagram.css">
+<link rel="stylesheet" href="assets/vendor/lenis/lenis.css">
 <link rel="stylesheet" href="css/desicia.css">
+<link rel="stylesheet" href="css/experience.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script src="assets/backgrounds/backgrounds.js"></script>
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
@@ -69,7 +71,7 @@
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Skip to content</a>
     <a class="nav__logo" href="#top">DECISIA</a>
-    <nav class="nav__links" aria-label="Main">
+    <nav class="nav__links" aria-label="Main" data-lenis-prevent>
       <div class="nav__item">
         <a class="nav__link" href="#services">Services <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="nav__menu">
@@ -115,12 +117,12 @@
     <div class="wrap"><div class="hero-text">
       <div class="hero__c">
         <a class="pill" href="#method"><span data-assumed>First system live in 12 weeks</span><span class="muted">See the plan</span></a>
-        <h1 id="hero-h">Enterprise AI, from data to action</h1>
+        <h1 id="hero-h"><span>Enterprise AI,</span> <span>from data to action</span></h1>
         <p class="hero__lead">DECISIA builds the forecasts, the automations and the process changes that turn your company data into decisions people approve and systems carry out.</p>
         <div class="btn-row"><a class="btn btn--primary" href="#book">Book a call<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#demo">See the live demo</a></div>
       </div>
-      <div class="hero__window hero__window--lit" data-ui-pause-host role="img" aria-label="The DECISIA operations console flags a stockout risk at the Rotterdam distribution centre, reads sales, orders and lead times, proposes a purchase order and waits for approval">
-        <div class="ly-piece dw ui" aria-hidden="true">
+      <div class="hero__window hero__window--lit" data-ui-pause-host>
+        <div class="ly-piece dw ui" role="img" aria-label="The DECISIA operations console flags a stockout risk at the Rotterdam distribution centre, reads sales, orders and lead times, proposes a purchase order and waits for approval">
           <div class="dw__bar"><span class="dw__dots"><i></i><i></i><i></i></span><b>Operations console</b><span class="dw__sep">Rotterdam DC</span><span class="sp"></span><span class="dw__mono">SAP · Snowflake</span></div>
           <div class="dw__body">
             <div class="dw__list">
@@ -146,6 +148,7 @@
     <div class="wrap">
       <div class="grid grid--top split">
         <div class="span-6 split__text">
+          <p class="section-index" aria-hidden="true">01 / The challenge</p>
           <h2 id="thesis-h">Where AI and analytics projects stall</h2>
           <p class="t-lead measure">A model gets built and a dashboard ships, yet no decision changes. The value sits in the step after the insight.</p>
           <ul class="gaps">
@@ -166,7 +169,8 @@
   <section class="section" id="services" style="--hm:2" aria-labelledby="services-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="services-h">DECISIA services. <span class="muted">One team for all three, so nothing is lost between them.</span></h2>
+        <p class="section-index" aria-hidden="true">02 / What we do</p>
+          <h2 id="services-h">DECISIA services. <span class="muted">One team for all three, so nothing is lost between them.</span></h2>
       </div>
       <div class="grid svc">
         <article class="card card--row card--open span-4" id="svc-data">
@@ -225,7 +229,8 @@
   <section class="section ground-inverse demo" id="demo" data-moment="iris-opens" data-moment-opts='{"from":"base"}' aria-labelledby="demo-h">
     <div class="wrap">
       <div class="section-head demo__head">
-        <h2 id="demo-h">Live data and automation demo</h2>
+        <p class="section-index" aria-hidden="true">03 / See it work</p>
+          <h2 id="demo-h">Live data and automation demo</h2>
         <p>One demo workspace in three views. Run the pipeline, approve the automation, then enter your own numbers.</p>
       </div>
       <div class="tabs demo__tabs" role="tablist" aria-label="Demo views">
@@ -240,10 +245,10 @@
         <div class="dwin__view pipe" role="tabpanel" id="view-pipe" aria-labelledby="tab-pipe" data-pipe>
           <div class="pipe__sources">
             <p class="pipe__label">Sources</p>
-            <div class="src"><img class="ic" src="assets/icons/snowflake.svg" alt="" width="22" height="22"><span><b>Snowflake</b><em>Orders · 41.2M rows</em></span><i class="src__pipe" aria-hidden="true"><i></i></i></div>
-            <div class="src"><img class="ic" src="assets/icons/sap.svg" alt="" width="22" height="22"><span><b>SAP S/4HANA</b><em>Stock · 18 plants</em></span><i class="src__pipe" aria-hidden="true"><i></i></i></div>
-            <div class="src"><img class="ic" src="assets/icons/salesforce.svg" alt="" width="22" height="22"><span><b>Salesforce</b><em>Pipeline · 6,140 deals</em></span><i class="src__pipe" aria-hidden="true"><i></i></i></div>
-            <div class="src"><img class="ic ic-ink" src="assets/icons/kafka.svg" alt="" width="22" height="22"><span><b>Kafka</b><em>Events · 2.3k a second</em></span><i class="src__pipe" aria-hidden="true"><i></i></i></div>
+            <div class="src"><img class="ic" src="assets/icons/snowflake.svg" alt="" width="22" height="22" loading="lazy"><span><b>Snowflake</b><em>Orders · 41.2M rows</em></span><i class="src__pipe" aria-hidden="true"><i></i></i></div>
+            <div class="src"><img class="ic" src="assets/icons/sap.svg" alt="" width="22" height="22" loading="lazy"><span><b>SAP S/4HANA</b><em>Stock · 18 plants</em></span><i class="src__pipe" aria-hidden="true"><i></i></i></div>
+            <div class="src"><img class="ic" src="assets/icons/salesforce.svg" alt="" width="22" height="22" loading="lazy"><span><b>Salesforce</b><em>Pipeline · 6,140 deals</em></span><i class="src__pipe" aria-hidden="true"><i></i></i></div>
+            <div class="src"><img class="ic ic-ink" src="assets/icons/kafka.svg" alt="" width="22" height="22" loading="lazy"><span><b>Kafka</b><em>Events · 2.3k a second</em></span><i class="src__pipe" aria-hidden="true"><i></i></i></div>
           </div>
           <ol class="pipe__steps" aria-label="Pipeline steps">
             <li class="step is-done" data-step-i="0"><span class="step__state" aria-hidden="true"></span><b>Ingest</b><em>38 s · 4 sources</em><i class="step__pipe" aria-hidden="true"><i></i></i></li>
@@ -329,6 +334,7 @@
     <div class="wrap">
       <div class="grid grid--top split">
         <div class="span-6 split__text">
+          <p class="section-index" aria-hidden="true">04 / Where it fits</p>
           <h2 id="industries-h">Industries and integrations</h2>
           <p class="t-lead measure">Industries with many decisions a day and the data to back them.</p>
           <ul class="rows inds">
@@ -352,7 +358,8 @@
   <section class="section ground-surface" id="method" aria-labelledby="method-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="method-h">The engagement process</h2>
+        <p class="section-index" aria-hidden="true">05 / The process</p>
+          <h2 id="method-h">The engagement process</h2>
         <p class="measure">The same engineers from the first workshop to production.</p>
       </div>
       <div class="gantt" role="img" aria-label="Twelve-week plan: diagnose in weeks 1 and 2, build in weeks 3 to 8 with a demo every second week, parallel run in weeks 9 to 12 ending in sign-off, then operate." data-assumed>
@@ -374,7 +381,8 @@
   <!-- 7 QUESTIONS: the calm section, every answer open -->
   <section class="section" id="questions" aria-labelledby="questions-h">
     <div class="wrap">
-      <div class="section-head"><h2 id="questions-h">Questions buyers ask</h2></div>
+      <div class="section-head"><p class="section-index" aria-hidden="true">06 / Common questions</p>
+          <h2 id="questions-h">Questions buyers ask</h2></div>
       <div class="grid grid--top">
         <div class="faq span-6">
           <div class="faq__item"><h3>Our data is messy. Can we start in week 1?</h3><p>Yes. Weeks 1 and 2 audit the data, and the first system uses only sources that pass.</p></div>
@@ -398,6 +406,7 @@
     <div class="wrap">
       <div class="grid grid--top split">
         <div class="span-6 split__text">
+          <p class="section-index" aria-hidden="true">07 / Built for ownership</p>
           <h2 id="security-h">Security, ownership and terms</h2>
           <p class="t-lead measure">What we sign before work starts.</p>
           <ul class="rows rows--spec terms">
@@ -434,6 +443,7 @@
     <div class="wrap">
       <div class="grid grid--top split">
         <div class="span-5 split__text">
+          <p class="section-index" aria-hidden="true">08 / Start a conversation</p>
           <h2 id="book-h">Book a call</h2>
           <p class="t-lead measure"><span data-assumed>45 minutes</span> with an engineer who would build your system. Bring one decision you want to improve.</p>
           <div class="panel panel--solo panel--book">
@@ -517,6 +527,7 @@
 <script type="module" src="assets/motion/motion.js"></script>
 <script type="module" src="assets/layout/layout.js"></script>
 <script type="module" src="assets/diagrams/mount.js"></script>
+<script type="module" src="js/experience.js"></script>
 <script type="module" src="js/demo.js"></script>
 </body>
 </html>
