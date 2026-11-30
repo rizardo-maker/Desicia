@@ -132,7 +132,11 @@ function openTabLinks() {
     const tab = document.getElementById(id);
     if (!tab || tab.getAttribute('role') !== 'tab') return false;
     tab.click();
-    document.getElementById('demo')?.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' });
+    const demo = document.getElementById('demo');
+    if (demo) {
+      if (window.decisiaScrollTo) window.decisiaScrollTo(demo);
+      else demo.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' });
+    }
     tab.focus({ preventScroll: true });
     return true;
   };

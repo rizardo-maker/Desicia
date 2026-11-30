@@ -145,3 +145,7 @@ Scale's figures and testimonials format, Distyl's coined concept, any competitor
 - **Proof without proof:** written terms (success metric before build, fixed price per phase, client owns everything, exit after any phase), a demo the buyer can operate, the security model in plain words, and one honest admission ("we are new").
 - **Positioning sentence (proposed, for client approval):** DECISIA is the AI engineering firm that takes one business decision from raw data to an automated, measured action in production — in the client's cloud, under the client's ownership.
 - **Look:** paper and ink with a deep emerald accent; real system UI as every picture; one dark band for the demo.
+
+### 30 Nov 2026 experience re-check
+
+Revisited Linear, Vercel, Palantir AIP, Snowflake, Databricks, Distyl, Faculty and Scale. Linear and Databricks reinforced demonstrating an interface and its state; Palantir reinforced showing the human review step and execution history; Snowflake reinforced the data-to-action diagram. The other sites' logos, customer outcomes and metrics are not DECISIA evidence and were not reused. Watermelon local catalog inspiration suggested staggered editorial hero/feature/contact compositions; the implementation adapts the principles to the existing static stack rather than importing its React components.

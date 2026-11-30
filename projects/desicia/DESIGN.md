@@ -78,3 +78,7 @@ paper). Dark UI windows sit only on light grounds (hero, services); on the dark 
 5. Micro: kit hover layer gated to `(hover: hover) and (pointer: fine)`; press 100–160 ms; tab indicator.
 - Easing `cubic-bezier(.22,1,.36,1)`; UI ≤ 300 ms; transform/opacity only; reserved sizes → zero CLS;
   `prefers-reduced-motion`: every loop, flow and moment shows its finished state.
+
+### Experience layer, 30 Nov 2026
+
+The long-form page uses numbered mono folios for wayfinding, an architectural console stage, a sticky desktop decision diagram and restrained viewport entrances. The demo remains the dark focal point; the close uses a short curtain-like reveal. Pointer-only spotlights and small CTA translations are decorative and never required for understanding. A reduced-motion preference disables smooth scrolling and these enhancements. Lenis is vendored, with a single RAF driver; native scrolling is the fallback.
