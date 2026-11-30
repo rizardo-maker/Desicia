@@ -25,7 +25,6 @@
 <link rel="stylesheet" href="assets/system.css">
 <link rel="stylesheet" href="assets/ui/cards.css">
 <link rel="stylesheet" href="assets/motion/motion.css">
-<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
 <link rel="stylesheet" href="assets/layout/layout.css">
 <link rel="stylesheet" href="assets/icons/icon.css">
 <style>
@@ -47,12 +46,9 @@
 <link rel="stylesheet" href="assets/vendor/lenis/lenis.css">
 <link rel="stylesheet" href="css/desicia.css">
 <link rel="stylesheet" href="css/experience.css">
+<link rel="stylesheet" href="css/unslop.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-<script src="assets/backgrounds/backgrounds.js"></script>
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
-<link rel="modulepreload" href="assets/moments/moments.js">
-<link rel="modulepreload" href="assets/moments/lib.js">
-<link rel="modulepreload" href="assets/moments/iris-opens/moment.js">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"DECISIA","description":"AI data analytics, AI automation and AI transformation for enterprise operations.","areaServed":"Worldwide","knowsAbout":["Data analytics","Forecasting","Workflow automation","AI agents","Process modernisation"],"potentialAction":{"@type":"CommunicateAction","name":"Book a call","target":"#book"}}
 </script>
@@ -60,11 +56,8 @@
 <body>
 <!-- type: software (AI engineering firm whose deliverable is running software; taste kind software, so the demo,
      tabs and diagrams are allowed)
-     deal: hero centred, nav nav-centre, close close-type, footer footer-statement, rhythm dark-band, buttons tonal,
-     mark wordmark, effect: a still mesh of the page tones in CSS (gradient-mesh's own tones; its WebGL frame rendered black islands in headless checks, so the still is drawn in CSS), ground sage (lit panels)
-     moments: iris-opens on #demo (dealt with letters-assemble, which was left out: letter-by-letter type is the
-     category cliche found in research, see research/COMPETITORS.md)
-     beats: hero loop (console story) · #demo iris-opens + the click-driven pipeline and automation runs
+     composition: quiet paper/ink surfaces, an illustrative hero console and an interactive demo band
+     interaction: click-driven pipeline and automation runs; no autoplay in the example visuals
      screens at 1440x900: top, thesis, services, demo, industries, method, questions, security, book, contact -->
 
 <header class="nav nav--centre">
@@ -112,17 +105,17 @@
 </header>
 
 <main id="top">
-  <!-- 1 HERO (centred): the console's story is the page's one timed loop; its ground is the one effect, drawn once -->
-  <section class="hero hero--centred" data-enter aria-labelledby="hero-h">
+  <!-- Hero: the example shows a decision and its approval. -->
+  <section class="hero hero--centred" aria-labelledby="hero-h">
     <div class="wrap"><div class="hero-text">
       <div class="hero__c">
-        <a class="pill" href="#method"><span data-assumed>First system live in 12 weeks</span><span class="muted">See the plan</span></a>
         <h1 id="hero-h"><span>Enterprise AI,</span> <span>from data to action</span></h1>
         <p class="hero__lead">DECISIA builds the forecasts, the automations and the process changes that turn your company data into decisions people approve and systems carry out.</p>
-        <div class="btn-row"><a class="btn btn--primary" href="#book">Book a call<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#demo">See the live demo</a></div>
+        <div class="btn-row"><a class="btn btn--primary" href="#book">Book a call<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#demo">Explore the demo</a></div>
       </div>
-      <div class="hero__window hero__window--lit" data-ui-pause-host>
-        <div class="ly-piece dw ui" role="img" aria-label="The DECISIA operations console flags a stockout risk at the Rotterdam distribution centre, reads sales, orders and lead times, proposes a purchase order and waits for approval">
+      <div class="hero__window hero__window--lit">
+        <p class="hero__caption">Example scenario <span>·</span> Supply chain</p>
+        <div class="ly-piece dw ui" role="img" aria-label="Illustrative scenario: the operations console flags a stockout risk at the Rotterdam distribution centre, reads sales, orders and lead times, proposes a purchase order and waits for approval">
           <div class="dw__bar"><span class="dw__dots"><i></i><i></i><i></i></span><b>Operations console</b><span class="dw__sep">Rotterdam DC</span><span class="sp"></span><span class="dw__mono">SAP · Snowflake</span></div>
           <div class="dw__body">
             <div class="dw__list">
@@ -131,7 +124,7 @@
               <div class="dw__item"><i class="dw__dot"></i><b>Invoice mismatch · 3 POs</b><time>08:57</time><span>Accounts payable · €6,940 open</span></div>
               <div class="dw__item"><i class="dw__dot"></i><b>Churn risk · 12 accounts</b><time>08:31</time><span>Customer success · renewals in Q1</span></div>
             </div>
-            <div class="dw__thread" data-ly-steps="900">
+            <div class="dw__thread">
               <div class="dw__msg dw__msg--signal"><span class="dw__tag">Forecast</span>SKU 4471 will run out at Rotterdam DC in 9 days.</div>
               <div class="dw__tool" data-step><span class="dw__spin"></span>Read 26 weeks of sales, 14 open orders and supplier lead times</div>
               <div class="dw__msg dw__msg--bot" data-step>Raise PO 88213: 1,200 units, €18,420, arriving in 6 days. Stock stays above two weeks of cover.<small>4 sources</small></div>
@@ -148,7 +141,6 @@
     <div class="wrap">
       <div class="grid grid--top split">
         <div class="span-6 split__text">
-          <p class="section-index" aria-hidden="true">01 / The challenge</p>
           <h2 id="thesis-h">Where AI and analytics projects stall</h2>
           <p class="t-lead measure">A model gets built and a dashboard ships, yet no decision changes. The value sits in the step after the insight.</p>
           <ul class="gaps">
@@ -159,7 +151,7 @@
           <p class="thesis__close">DECISIA builds all four steps as one system: data, decision, action, measurement.</p>
         </div>
         <div class="panel panel--solo span-6 start-7">
-          <div class="dg" data-diagram data-ui-cycles="2"><script type="application/json">{"layout":"bowtie","alt":"Sales, stock and customer data flow from Snowflake, SAP and Salesforce into one forecast, which posts a decision to Slack, raises an order in SAP and updates the CFO report.","sources":[{"label":"Snowflake","icon":"snowflake","sub":"Sales history"},{"label":"SAP","icon":"logos:sap","sub":"Stock and orders"},{"label":"Salesforce","icon":"salesforce","sub":"Customer pipeline"}],"core":{"label":"Forecast"},"targets":[{"label":"Decision","icon":"slack","sub":"Posted to #supply"},{"label":"Order raised","icon":"logos:sap","sub":"After approval","done":true},{"label":"CFO report","icon":"ui:chart-column","sub":"Every Monday"}],"motion":{"cycle":3.2}}</script></div>
+          <div class="dg" data-diagram><script type="application/json">{"layout":"bowtie","alt":"Sales, stock and customer data flow from Snowflake, SAP and Salesforce into one forecast, which posts a decision to Slack, raises an order in SAP and updates the CFO report.","sources":[{"label":"Snowflake","icon":"snowflake","sub":"Sales history"},{"label":"SAP","icon":"logos:sap","sub":"Stock and orders"},{"label":"Salesforce","icon":"salesforce","sub":"Customer pipeline"}],"core":{"label":"Forecast"},"targets":[{"label":"Decision","icon":"slack","sub":"Posted to #supply"},{"label":"Order raised","icon":"logos:sap","sub":"After approval","done":true},{"label":"CFO report","icon":"ui:chart-column","sub":"Every Monday"}],"motion":{"pulse":"none"}}</script></div>
         </div>
       </div>
     </div>
@@ -169,7 +161,6 @@
   <section class="section" id="services" style="--hm:2" aria-labelledby="services-h">
     <div class="wrap">
       <div class="section-head">
-        <p class="section-index" aria-hidden="true">02 / What we do</p>
           <h2 id="services-h">DECISIA services. <span class="muted">One team for all three, so nothing is lost between them.</span></h2>
       </div>
       <div class="grid svc">
@@ -225,13 +216,12 @@
     </div>
   </section>
 
-  <!-- 4 DEMO: the dark band, iris-opens; three click-driven views of one workspace (js/demo.js) -->
-  <section class="section ground-inverse demo" id="demo" data-moment="iris-opens" data-moment-opts='{"from":"base"}' aria-labelledby="demo-h">
+  <!-- 4 DEMO: three click-driven views of a sample workspace (js/demo.js) -->
+  <section class="section ground-inverse demo" id="demo" aria-labelledby="demo-h">
     <div class="wrap">
       <div class="section-head demo__head">
-        <p class="section-index" aria-hidden="true">03 / See it work</p>
-          <h2 id="demo-h">Live data and automation demo</h2>
-        <p>One demo workspace in three views. Run the pipeline, approve the automation, then enter your own numbers.</p>
+          <h2 id="demo-h">Data and automation demo</h2>
+        <p>Explore a sample workspace in three views. Run the pipeline, approve the automation, then enter your own numbers.</p>
       </div>
       <div class="tabs demo__tabs" role="tablist" aria-label="Demo views">
         <button class="tab" role="tab" id="tab-pipe" aria-selected="true" aria-controls="view-pipe" type="button">Pipeline</button>
@@ -239,7 +229,7 @@
         <button class="tab" role="tab" id="tab-value" aria-selected="false" aria-controls="view-value" type="button">Value estimate</button>
       </div>
       <div class="dwin ui ui-demo" data-visual>
-        <div class="dwin__bar"><span class="dw__dots" aria-hidden="true"><i></i><i></i><i></i></span><b>Demo workspace</b><span class="dw__sep">Supply chain · EU</span><span class="sp"></span><span class="dw__mono" data-demo-clock>Freshness 4 min</span></div>
+        <div class="dwin__bar"><span class="dw__dots" aria-hidden="true"><i></i><i></i><i></i></span><b>Demo workspace</b><span class="dw__sep">Supply chain · EU</span><span class="sp"></span><span class="dw__mono" data-demo-clock>Sample data</span></div>
 
         <!-- view 1: pipeline -->
         <div class="dwin__view pipe" role="tabpanel" id="view-pipe" aria-labelledby="tab-pipe" data-pipe>
@@ -334,7 +324,6 @@
     <div class="wrap">
       <div class="grid grid--top split">
         <div class="span-6 split__text">
-          <p class="section-index" aria-hidden="true">04 / Where it fits</p>
           <h2 id="industries-h">Industries and integrations</h2>
           <p class="t-lead measure">Industries with many decisions a day and the data to back them.</p>
           <ul class="rows inds">
@@ -358,7 +347,6 @@
   <section class="section ground-surface" id="method" aria-labelledby="method-h">
     <div class="wrap">
       <div class="section-head">
-        <p class="section-index" aria-hidden="true">05 / The process</p>
           <h2 id="method-h">The engagement process</h2>
         <p class="measure">The same engineers from the first workshop to production.</p>
       </div>
@@ -381,7 +369,7 @@
   <!-- 7 QUESTIONS: the calm section, every answer open -->
   <section class="section" id="questions" aria-labelledby="questions-h">
     <div class="wrap">
-      <div class="section-head"><p class="section-index" aria-hidden="true">06 / Common questions</p>
+      <div class="section-head">
           <h2 id="questions-h">Questions buyers ask</h2></div>
       <div class="grid grid--top">
         <div class="faq span-6">
@@ -406,7 +394,6 @@
     <div class="wrap">
       <div class="grid grid--top split">
         <div class="span-6 split__text">
-          <p class="section-index" aria-hidden="true">07 / Built for ownership</p>
           <h2 id="security-h">Security, ownership and terms</h2>
           <p class="t-lead measure">What we sign before work starts.</p>
           <ul class="rows rows--spec terms">
@@ -443,7 +430,6 @@
     <div class="wrap">
       <div class="grid grid--top split">
         <div class="span-5 split__text">
-          <p class="section-index" aria-hidden="true">08 / Start a conversation</p>
           <h2 id="book-h">Book a call</h2>
           <p class="t-lead measure"><span data-assumed>45 minutes</span> with an engineer who would build your system. Bring one decision you want to improve.</p>
           <div class="panel panel--solo panel--book">
@@ -519,9 +505,6 @@
   </div>
 </footer>
 
-<nav class="actionbar" aria-label="Quick actions">
-  <a class="btn btn--primary" href="#book">Book a call</a>
-</nav>
 
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>

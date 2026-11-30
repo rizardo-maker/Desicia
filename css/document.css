@@ -1,0 +1,9 @@
+/* A consistent, quiet reading shell for privacy, terms and the not-found page. */
+.doc { padding: calc(var(--nav) + 64px) 0 96px; }
+.doc > .wrap { max-width: 920px; }
+.doc h1 { max-width: 16ch; }
+.doc h2 { max-width: 32ch; }
+.doc p, .doc li { line-height: 1.65; }
+.doc__foot { margin-top: 64px; padding-top: 24px; border-top: 1px solid color-mix(in oklab, var(--p-ink) 14%, transparent); }
+.doc__foot a { display: inline-flex; min-height: 44px; align-items: center; text-underline-offset: 4px; }
+@media (max-width: 639px) { .doc { padding: calc(var(--nav) + 48px) 0 72px; } .doc__foot { margin-top: 48px; } }

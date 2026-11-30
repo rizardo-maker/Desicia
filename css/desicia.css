@@ -362,16 +362,6 @@ p, li { text-wrap: pretty; }
   .vcmp__row i, .pipe__out { transition: none; }
 }
 
-/* the hero's ground: a still mesh of the page tones (gradient-mesh's own tone set for this palette, drawn in CSS:
-   no WebGL frame, nothing moves, the same picture on every device) */
-.hero--centred .hero__window--lit { background:
-  radial-gradient(42% 70% at 12% 22%, #ebf1e7, transparent 72%),
-  radial-gradient(38% 80% at 88% 18%, #6a9778, transparent 70%),
-  radial-gradient(36% 70% at 70% 92%, #a1bfa2, transparent 72%),
-  radial-gradient(30% 60% at 4% 88%, #436d51, transparent 70%),
-  radial-gradient(44% 70% at 50% 40%, #d3ddcb, transparent 75%),
-  #b1c0a5; }
-
 /* the secondary button stands off the paper (1.5:1) while staying tonal */
 html[data-buttons="tonal"] .btn--secondary { background: #c6cdc2; }
 @media (hover: hover) and (pointer: fine) { html[data-buttons="tonal"] .btn--secondary:hover { background: #bcc4b8; } }

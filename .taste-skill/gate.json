@@ -1,25 +1,34 @@
 {
- "start": "2026-11-30T17:00:52.753Z",
- "round": 0,
+ "start": "2026-11-30T17:38:24.342Z",
+ "round": 3,
  "idle": 0,
- "errors": 2,
- "status": "error",
+ "errors": 0,
+ "status": "open",
  "history": [
   {
-   "at": "2026-11-30T17:05:36.727Z",
+   "at": "2026-11-30T17:40:42.155Z",
    "mode": "manual",
-   "status": "error",
-   "fails": 0,
-   "round": 0,
+   "status": "fail",
+   "fails": 34,
+   "round": 1,
    "reused": false,
    "stopHookActive": false
   },
   {
-   "at": "2026-11-30T17:09:07.543Z",
+   "at": "2026-11-30T17:43:31.245Z",
    "mode": "manual",
-   "status": "error",
-   "fails": 0,
-   "round": 0,
+   "status": "fail",
+   "fails": 30,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-30T17:47:33.773Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 31,
+   "round": 3,
    "reused": false,
    "stopHookActive": false
   }
@@ -33,27 +42,1250 @@
   "category": "enterprise AI engineering",
   "primary": "Book a call",
   "rounds": 3,
-  "start": "2026-11-30T17:00:52.753Z",
+  "start": "2026-11-30T17:38:24.342Z",
   "by": "gate.mjs --start"
  },
  "manual": true,
- "fp": "3a22399572de8158",
+ "roundKey": "03ed0e7c476498d8:62fbcc62",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "03ed0e7c476498d8",
  "page": "index.html",
  "found": {
-  "fails": [],
-  "warns": [],
-  "crashed": [
-   "consistency.mjs gave no report (exit 1: Error: No Chrome, Edge or Chromium found; set CHROME_PATH.)",
-   "check.mjs could not run (exit 2: no Chrome found (set CHROME_PATH))"
+  "fails": [
+   {
+    "check": "card-family",
+    "where": "section#questions > div.wrap > div.grid.grid--top > div.faq.span-6:nth-of-type(1) \"Our data is messy. Can we start in week \"",
+    "msg": "9 cards of one kind (.span-6) set their titles in 2 faces: libre franklin (2, like \"Our data is messy. Can w\"), source serif 4 (3, like \"Where AI and analytics p\")",
+    "fix": "draw one card part one way: one fill and one title face for every card of a kind (one featured card may differ)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "card-family"
+    ],
+    "wheres": [
+     "section#questions > div.wrap > div.grid.grid--top > div.faq.span-6:nth-of-type(1) \"Our data is messy. Can we start in week \""
+    ]
+   },
+   {
+    "check": "button-styles",
+    "where": "(one screen)",
+    "msg": "3 button styles on one screen: soft, fill #006d41 (\"Book a call\"); soft, fill #c6cdc2 (\"Run pipeline\", in a mock); round, fill gradient, outline #006d40 (\"DECISIA\", in a mock); the odd one out: \"DECISIA\"",
+    "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "button-styles"
+    ],
+    "wheres": [
+     "(one screen)"
+    ]
+   },
+   {
+    "check": "copy-fact",
+    "where": "h1#hero-h \"Enterprise AI, from data to action\"",
+    "msg": "the first screen holds no number, price, date, place, platform or genre",
+    "fix": "put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-fact"
+    ],
+    "wheres": [
+     "h1#hero-h \"Enterprise AI, from data to action\""
+    ]
+   },
+   {
+    "check": "copy-headings",
+    "where": "h2#thesis-h \"Where AI and analytics projects stall\"",
+    "msg": "\"Where AI and analytics projects stall\" names no product, part, place or section (5 headings like it; at most one brand line per page) (and 4 more like it: \"Data analytics and forec\", \"Workflow automation\", \"Data and automation demo\", \"Which models run the aut\")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "h2#thesis-h \"Where AI and analytics projects stall\""
+    ]
+   },
+   {
+    "check": "section-tile",
+    "where": "section#thesis \"Where AI and analytics projects stall\"",
+    "msg": "the section is 789px tall (0.88 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 717px of it and 111px of the next section, its heading \"DECISIA services. One team for\" on screen",
+    "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-tile"
+    ],
+    "wheres": [
+     "section#thesis \"Where AI and analytics projects stall\""
+    ]
+   },
+   {
+    "check": "section-tile",
+    "where": "section#services \"DECISIA services. One team for all three\"",
+    "msg": "the section is 768px tall (0.85 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 695px of it and 133px of the next section, its heading \"Data and automation demo\" on screen",
+    "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-tile"
+    ],
+    "wheres": [
+     "section#services \"DECISIA services. One team for all three\""
+    ]
+   },
+   {
+    "check": "hero-enter",
+    "where": "main#top > section.hero.hero--centred",
+    "msg": "the hero does not enter on load: no data-enter on the hero (motion.md, The hero's entrance)",
+    "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-enter"
+    ],
+    "wheres": [
+     "main#top > section.hero.hero--centred"
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#questions \"Questions buyers ask Our data is messy. \"",
+    "msg": "the section is 738px tall (0.8 screens), 162px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height",
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "section#questions \"Questions buyers ask Our data is messy. \"",
+     "#questions section.section \"Questions buyers ask Our data is\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#security \"Security, ownership and terms What we si\"",
+    "msg": "the section is 752px tall (0.8 screens), 148px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height",
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "section#security \"Security, ownership and terms What we si\"",
+     "#security section.section \"Security, ownership and terms Wh\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#method \"The engagement process The same engineer\"",
+    "msg": "the section is 752px tall (0.8 screens), 148px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 6 more like it: \"DECISIA services. One te\", \"Book a call with DECISIA\", \"Industries and integrati\") (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height",
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "section#method \"The engagement process The same engineer\"",
+     "#method section.section.ground-surface \"The engagement process The same \""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#industries \"Industries and integrations Industries w\"",
+    "msg": "the section starts at 3296px, 304px above the screen grid (4 x 900px): sections start on whole screens (and 5 more like it: \"Data and automation demo\", \"Security, ownership and \", \"DECISIA services. One te\") (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height",
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "section#industries \"Industries and integrations Industries w\"",
+     "#industries section.section \"Industries and integrations Indu\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "section#industries \"Industries and integrations Industries w\"",
+    "msg": "the screen at scroll 3600px (stride 4) shows 407px of section 5 and the content of 2 sections, over 24px each beside section 6: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section",
+     "neighbour"
+    ],
+    "wheres": [
+     "section#industries \"Industries and integrations Industries w\"",
+     "#industries section.section \"Industries and integrations Indu\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "h2#industries-h \"Industries and integrations\"",
+    "msg": "the screen at scroll 2700px (stride 3) shows 304px of section 5 and the heading of section 5 whole and the content of 2 sections, over 24px each beside section 4: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "h2#industries-h \"Industries and integrations\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "section#method \"The engagement process The same engineer\"",
+    "msg": "the screen at scroll 4500px (stride 5) shows 259px of section 6 and the content of 2 sections, over 24px each beside section 7: a screen shows one section (another may peek 8px, 24px WARN) (and 12 more like it: scroll 1800px, scroll 4831px, scroll 5569px) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section",
+     "neighbour"
+    ],
+    "wheres": [
+     "section#method \"The engagement process The same engineer\"",
+     "#method section.section.ground-surface \"The engagement process The same \""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "main#top > section.hero.hero--centred > div.wrap > div.hero-text \"Enterprise AI, from data to action DECIS\"",
+    "msg": "the two columns of the split start 33px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "main#top > section.hero.hero--centred > div.wrap > div.hero-text \"Enterprise AI, from data to action DECIS\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#book > div.wrap > div.grid.grid--top \"Book a call 45 minutes with an engineer \"",
+    "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 732, the first split's at 696 (SR-8)",
+    "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#book > div.wrap > div.grid.grid--top \"Book a call 45 minutes with an engineer \""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#thesis > div.wrap > div.grid.grid--top \"Where AI and analytics projects stall A \"",
+    "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 732, the first split's at 696 (and 3 more like it: \"Industries and integrati\", \"Our data is messy. Can w\", \"Security, ownership and \") (SR-8)",
+    "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#thesis > div.wrap > div.grid.grid--top \"Where AI and analytics projects stall A \""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.hero.hero--centred div.hero__window.hero__window--lit \"Example scenario · Supply chain \"",
+    "msg": "starts at x 695.6; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.hero.hero--centred div.hero__window.hero__window--lit \"Example scenario · Supply chain \""
+    ]
+   },
+   {
+    "check": "screen-short",
+    "where": "#thesis section.section \"Where AI and analytics projects \"",
+    "msg": "789px tall; one screen under the nav is 900px",
+    "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "#thesis section.section \"Where AI and analytics projects \""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#thesis section.section \"Where AI and analytics projects \"",
+    "msg": "framed, 22px of #services section.section \"DECISIA services. One team for a\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#thesis section.section \"Where AI and analytics projects \""
+    ]
+   },
+   {
+    "check": "screen-short",
+    "where": "#services section.section \"DECISIA services. One team for a\"",
+    "msg": "768px tall; one screen under the nav is 900px",
+    "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "#services section.section \"DECISIA services. One team for a\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#services section.section \"DECISIA services. One team for a\"",
+    "msg": "framed, 36px of #demo section.section.ground-inverse \"Data and automation demo Explore\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#services section.section \"DECISIA services. One team for a\""
+    ]
+   },
+   {
+    "check": "screen-short",
+    "where": "#demo section.section.ground-inverse \"Data and automation demo Explore\"",
+    "msg": "840px tall; one screen under the nav is 900px",
+    "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "#demo section.section.ground-inverse \"Data and automation demo Explore\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#questions section.section \"Questions buyers ask Our data is\"",
+    "msg": "framed, 66px of #security section.section \"Security, ownership and terms Wh\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#questions section.section \"Questions buyers ask Our data is\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#security section.section \"Security, ownership and terms Wh\"",
+    "msg": "framed, 52px of #book section.section.ground-surface \"Book a call 45 minutes with an e\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#security section.section \"Security, ownership and terms Wh\""
+    ]
+   },
+   {
+    "check": "screen-short",
+    "where": "#book section.section.ground-surface \"Book a call 45 minutes with an e\"",
+    "msg": "809px tall; one screen under the nav is 900px",
+    "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "#book section.section.ground-surface \"Book a call 45 minutes with an e\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#book section.section.ground-surface \"Book a call 45 minutes with an e\"",
+    "msg": "framed, 91px of the footer shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#book section.section.ground-surface \"Book a call 45 minutes with an e\""
+    ]
+   },
+   {
+    "check": "neighbour-ground",
+    "where": "#services section.section \"DECISIA services. One team for a\"",
+    "msg": "framed, 20px of #demo section.section.ground-inverse \"Data and automation demo Explore\"'s ground shows",
+    "fix": "end the ground with the section",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour-ground"
+    ],
+    "wheres": [
+     "#services section.section \"DECISIA services. One team for a\""
+    ]
+   },
+   {
+    "check": "hero-fold",
+    "where": "section.hero.hero--centred section.hero.hero--centred \"Enterprise AI, from data to acti\"",
+    "msg": "ends at y 849, past the fold (844): 1.01 screens tall",
+    "fix": "the hero fills the first screen alone, its button inside it",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "hero-fold"
+    ],
+    "wheres": [
+     "section.hero.hero--centred section.hero.hero--centred \"Enterprise AI, from data to acti\""
+    ]
+   },
+   {
+    "check": "hero-maxchars",
+    "where": "section.hero.hero--centred section.hero.hero--centred \"Enterprise AI, from data to acti\"",
+    "msg": "with a 34-character h1 (heroes.json maxChars): ends at y 849, past the fold (844): 1.01 screens tall",
+    "fix": "shorten the h1 or give the hero room for the longest headline",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "hero-maxchars"
+    ],
+    "wheres": [
+     "section.hero.hero--centred section.hero.hero--centred \"Enterprise AI, from data to acti\""
+    ]
+   }
   ],
+  "warns": [
+   {
+    "check": "cut-text",
+    "where": "div.dw__body > div.dw__list > div.dw__item:nth-of-type(2) > b \"Stockout risk · SKU 4471\"",
+    "msg": "shortened with an ellipsis (and 5 more like it: \"Rotterdam DC · 9 days of\", \"Invoice mismatch · 3 POs\", \"Accounts payable · €6,94\", \"Churn risk · 12 accounts\", ...)",
+    "fix": "give the text room: no overflow clipping a line, no line past its box",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#security \"Security, ownership and terms\"",
+    "msg": "pictures, effects and mocks cover 21% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "text-only",
+    "where": "section#questions \"Questions buyers ask\"",
+    "msg": "the section is only text: no picture, icon, mock or effect in it",
+    "fix": "give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "button-styles",
+    "where": "button#tab-pipe \"Pipeline\"",
+    "msg": "the selected tab \"Pipeline\" is drawn as a filled soft in #eef1ed (its sliding indicator), a fill none of the page's buttons use (#006d41, #c6cdc2): it reads as one more button style",
+    "fix": "draw the selected tab as a line under its word, or in the primary button's fill",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-scale",
+    "where": "div.grid.grid--top > div.faq.span-6:nth-of-type(1) > div.faq__item:nth-of-type(1) > h3 \"Our data is messy. Can we start in week \"",
+    "msg": "h3 headings in 3 sizes, 18px (\"Data analytics and forec\") to 22px (x1.22)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--centred / section#thesis",
+    "msg": "312px between these sections, +60% against the median 196px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#book / footer#contact",
+    "msg": "275px between these sections, +43% against the median 192px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "header.nav.nav--centre > div.wrap.nav__bar > a.nav__logo \"DECISIA\"",
+    "msg": "\"DECISIA\" opens a section headed \"Enterprise AI, from data to action\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-length",
+    "where": "section#questions \"Questions buyers ask\"",
+    "msg": "3 sections over 90 words a screen outside the UI mocks (\"Questions buyers ask\" 118, \"Security, ownership and \" 96, \"The engagement process\" 93); 70 words a screen across the page (631 words in 9 screens): a tech page says it in about 80 or fewer",
+    "fix": "cut every section to its heading, one line and the product UI: the UI says the rest; no second paragraph, no list of feature sentences",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "grounds",
+    "where": "section#demo \"Data and automation demo Explore a sampl\"",
+    "msg": "4 flat grounds across the page (#f5f8f3 section x6, #101814 section, #ebefe8 section x2, #cdd6c6 footer): three at most (the base, a surface, an inverse)",
+    "fix": "three flat grounds at most (the base, one surface, one inverse): lay the other bands on one of them",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-tile",
+    "where": "section#book \"Book a call\"",
+    "msg": "the section is 809px tall (0.90 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 737px of it and only 91px of the next section's ground (\"Book a call with DECISIA\"), none of its content (and 1 more like it: \"Book a call with DEC\")",
+    "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "main#top > section.hero.hero--centred \"Enterprise AI, from data to action\"",
+    "msg": "41% of the section is empty: 160px above its first content, 144px under its last (div.hero__window.hero__window--lit), in its 728px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav.nav--centre > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"book a call\"",
+    "msg": "\"book a call\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "assumed",
+    "where": "section#method > div.wrap > div.gantt:nth-of-type(2) \"Phase W1 W2 W3 W4 W5 W6 W7 W8 W9 W10 W11\"",
+    "msg": "6 facts marked as assumed, for the report: \"Phase W1 W2 W3 W4 W5 W6 W7 W8 W9 W10 W11 W12 After Diagnose \", \"weeks 1 and 2\", \"weeks 3 to 8\", \"weeks 9 to 12\", \"45 minutes\", \"45 min\"",
+    "fix": "list each assumed fact in the report for the client to confirm, or take it from the brief",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav",
+    "where": "header.nav.nav--centre > div.wrap.nav__bar > button.nav__toggle",
+    "msg": "the nav is lopsided: its last item ends 13px inside the content's edge (366px), while its first starts on the other edge",
+    "fix": "start the nav's first item and end its last on the content's two edges",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#book \"Book a call\"",
+    "msg": "pictures, effects and mocks cover 18% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#services \"DECISIA services. One team for all three\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "grounds",
+    "where": "section.hero.hero--centred > div.wrap > div.hero-text > div.hero__window.hero__window--lit \"Example scenario · Supply chain Operatio\"",
+    "msg": "5 flat grounds across the page (#f5f8f3 section x7, #e2e9df band, #101814 section, #ebefe8 section x2, #cdd6c6 footer): three at most (the base, a surface, an inverse)",
+    "fix": "three flat grounds at most (the base, one surface, one inverse): lay the other bands on one of them",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
   "seconds": {
-   "consistency": 0,
-   "layout": 0
+   "consistency": 132,
+   "layout": 3
   }
  },
- "open": [],
+ "open": [
+  {
+   "check": "card-family",
+   "where": "section#questions > div.wrap > div.grid.grid--top > div.faq.span-6:nth-of-type(1) \"Our data is messy. Can we start in week \"",
+   "msg": "9 cards of one kind (.span-6) set their titles in 2 faces: libre franklin (2, like \"Our data is messy. Can w\"), source serif 4 (3, like \"Where AI and analytics p\")",
+   "fix": "draw one card part one way: one fill and one title face for every card of a kind (one featured card may differ)",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "card-family"
+   ],
+   "wheres": [
+    "section#questions > div.wrap > div.grid.grid--top > div.faq.span-6:nth-of-type(1) \"Our data is messy. Can we start in week \""
+   ]
+  },
+  {
+   "check": "button-styles",
+   "where": "(one screen)",
+   "msg": "3 button styles on one screen: soft, fill #006d41 (\"Book a call\"); soft, fill #c6cdc2 (\"Run pipeline\", in a mock); round, fill gradient, outline #006d40 (\"DECISIA\", in a mock); the odd one out: \"DECISIA\"",
+   "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "button-styles"
+   ],
+   "wheres": [
+    "(one screen)"
+   ]
+  },
+  {
+   "check": "copy-fact",
+   "where": "h1#hero-h \"Enterprise AI, from data to action\"",
+   "msg": "the first screen holds no number, price, date, place, platform or genre",
+   "fix": "put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-fact"
+   ],
+   "wheres": [
+    "h1#hero-h \"Enterprise AI, from data to action\""
+   ]
+  },
+  {
+   "check": "copy-headings",
+   "where": "h2#thesis-h \"Where AI and analytics projects stall\"",
+   "msg": "\"Where AI and analytics projects stall\" names no product, part, place or section (5 headings like it; at most one brand line per page) (and 4 more like it: \"Data analytics and forec\", \"Workflow automation\", \"Data and automation demo\", \"Which models run the aut\")",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "h2#thesis-h \"Where AI and analytics projects stall\""
+   ]
+  },
+  {
+   "check": "section-tile",
+   "where": "section#thesis \"Where AI and analytics projects stall\"",
+   "msg": "the section is 789px tall (0.88 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 717px of it and 111px of the next section, its heading \"DECISIA services. One team for\" on screen",
+   "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-tile"
+   ],
+   "wheres": [
+    "section#thesis \"Where AI and analytics projects stall\""
+   ]
+  },
+  {
+   "check": "section-tile",
+   "where": "section#services \"DECISIA services. One team for all three\"",
+   "msg": "the section is 768px tall (0.85 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 695px of it and 133px of the next section, its heading \"Data and automation demo\" on screen",
+   "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-tile"
+   ],
+   "wheres": [
+    "section#services \"DECISIA services. One team for all three\""
+   ]
+  },
+  {
+   "check": "hero-enter",
+   "where": "main#top > section.hero.hero--centred",
+   "msg": "the hero does not enter on load: no data-enter on the hero (motion.md, The hero's entrance)",
+   "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-enter"
+   ],
+   "wheres": [
+    "main#top > section.hero.hero--centred"
+   ]
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#questions \"Questions buyers ask Our data is messy. \"",
+   "msg": "the section is 738px tall (0.8 screens), 162px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height",
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "section#questions \"Questions buyers ask Our data is messy. \"",
+    "#questions section.section \"Questions buyers ask Our data is\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#security \"Security, ownership and terms What we si\"",
+   "msg": "the section is 752px tall (0.8 screens), 148px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height",
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "section#security \"Security, ownership and terms What we si\"",
+    "#security section.section \"Security, ownership and terms Wh\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#method \"The engagement process The same engineer\"",
+   "msg": "the section is 752px tall (0.8 screens), 148px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 6 more like it: \"DECISIA services. One te\", \"Book a call with DECISIA\", \"Industries and integrati\") (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height",
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "section#method \"The engagement process The same engineer\"",
+    "#method section.section.ground-surface \"The engagement process The same \""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#industries \"Industries and integrations Industries w\"",
+   "msg": "the section starts at 3296px, 304px above the screen grid (4 x 900px): sections start on whole screens (and 5 more like it: \"Data and automation demo\", \"Security, ownership and \", \"DECISIA services. One te\") (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height",
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "section#industries \"Industries and integrations Industries w\"",
+    "#industries section.section \"Industries and integrations Indu\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "section#industries \"Industries and integrations Industries w\"",
+   "msg": "the screen at scroll 3600px (stride 4) shows 407px of section 5 and the content of 2 sections, over 24px each beside section 6: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section",
+    "neighbour"
+   ],
+   "wheres": [
+    "section#industries \"Industries and integrations Industries w\"",
+    "#industries section.section \"Industries and integrations Indu\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "h2#industries-h \"Industries and integrations\"",
+   "msg": "the screen at scroll 2700px (stride 3) shows 304px of section 5 and the heading of section 5 whole and the content of 2 sections, over 24px each beside section 4: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "h2#industries-h \"Industries and integrations\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "section#method \"The engagement process The same engineer\"",
+   "msg": "the screen at scroll 4500px (stride 5) shows 259px of section 6 and the content of 2 sections, over 24px each beside section 7: a screen shows one section (another may peek 8px, 24px WARN) (and 12 more like it: scroll 1800px, scroll 4831px, scroll 5569px) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section",
+    "neighbour"
+   ],
+   "wheres": [
+    "section#method \"The engagement process The same engineer\"",
+    "#method section.section.ground-surface \"The engagement process The same \""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "main#top > section.hero.hero--centred > div.wrap > div.hero-text \"Enterprise AI, from data to action DECIS\"",
+   "msg": "the two columns of the split start 33px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+   "fix": "top-align both columns of the split (align-items: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "main#top > section.hero.hero--centred > div.wrap > div.hero-text \"Enterprise AI, from data to action DECIS\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#book > div.wrap > div.grid.grid--top \"Book a call 45 minutes with an engineer \"",
+   "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 732, the first split's at 696 (SR-8)",
+   "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#book > div.wrap > div.grid.grid--top \"Book a call 45 minutes with an engineer \""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#thesis > div.wrap > div.grid.grid--top \"Where AI and analytics projects stall A \"",
+   "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 732, the first split's at 696 (and 3 more like it: \"Industries and integrati\", \"Our data is messy. Can w\", \"Security, ownership and \") (SR-8)",
+   "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#thesis > div.wrap > div.grid.grid--top \"Where AI and analytics projects stall A \""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.hero.hero--centred div.hero__window.hero__window--lit \"Example scenario · Supply chain \"",
+   "msg": "starts at x 695.6; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.hero.hero--centred div.hero__window.hero__window--lit \"Example scenario · Supply chain \""
+   ]
+  },
+  {
+   "check": "screen-short",
+   "where": "#thesis section.section \"Where AI and analytics projects \"",
+   "msg": "789px tall; one screen under the nav is 900px",
+   "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "#thesis section.section \"Where AI and analytics projects \""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#thesis section.section \"Where AI and analytics projects \"",
+   "msg": "framed, 22px of #services section.section \"DECISIA services. One team for a\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#thesis section.section \"Where AI and analytics projects \""
+   ]
+  },
+  {
+   "check": "screen-short",
+   "where": "#services section.section \"DECISIA services. One team for a\"",
+   "msg": "768px tall; one screen under the nav is 900px",
+   "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "#services section.section \"DECISIA services. One team for a\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#services section.section \"DECISIA services. One team for a\"",
+   "msg": "framed, 36px of #demo section.section.ground-inverse \"Data and automation demo Explore\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#services section.section \"DECISIA services. One team for a\""
+   ]
+  },
+  {
+   "check": "screen-short",
+   "where": "#demo section.section.ground-inverse \"Data and automation demo Explore\"",
+   "msg": "840px tall; one screen under the nav is 900px",
+   "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "#demo section.section.ground-inverse \"Data and automation demo Explore\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#questions section.section \"Questions buyers ask Our data is\"",
+   "msg": "framed, 66px of #security section.section \"Security, ownership and terms Wh\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#questions section.section \"Questions buyers ask Our data is\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#security section.section \"Security, ownership and terms Wh\"",
+   "msg": "framed, 52px of #book section.section.ground-surface \"Book a call 45 minutes with an e\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#security section.section \"Security, ownership and terms Wh\""
+   ]
+  },
+  {
+   "check": "screen-short",
+   "where": "#book section.section.ground-surface \"Book a call 45 minutes with an e\"",
+   "msg": "809px tall; one screen under the nav is 900px",
+   "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "#book section.section.ground-surface \"Book a call 45 minutes with an e\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#book section.section.ground-surface \"Book a call 45 minutes with an e\"",
+   "msg": "framed, 91px of the footer shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#book section.section.ground-surface \"Book a call 45 minutes with an e\""
+   ]
+  },
+  {
+   "check": "neighbour-ground",
+   "where": "#services section.section \"DECISIA services. One team for a\"",
+   "msg": "framed, 20px of #demo section.section.ground-inverse \"Data and automation demo Explore\"'s ground shows",
+   "fix": "end the ground with the section",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour-ground"
+   ],
+   "wheres": [
+    "#services section.section \"DECISIA services. One team for a\""
+   ]
+  },
+  {
+   "check": "hero-fold",
+   "where": "section.hero.hero--centred section.hero.hero--centred \"Enterprise AI, from data to acti\"",
+   "msg": "ends at y 849, past the fold (844): 1.01 screens tall",
+   "fix": "the hero fills the first screen alone, its button inside it",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "hero-fold"
+   ],
+   "wheres": [
+    "section.hero.hero--centred section.hero.hero--centred \"Enterprise AI, from data to acti\""
+   ]
+  },
+  {
+   "check": "hero-maxchars",
+   "where": "section.hero.hero--centred section.hero.hero--centred \"Enterprise AI, from data to acti\"",
+   "msg": "with a 34-character h1 (heroes.json maxChars): ends at y 849, past the fold (844): 1.01 screens tall",
+   "fix": "shorten the h1 or give the hero room for the longest headline",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "hero-maxchars"
+   ],
+   "wheres": [
+    "section.hero.hero--centred section.hero.hero--centred \"Enterprise AI, from data to acti\""
+   ]
+  }
+ ],
  "waived": [],
- "warnCount": 0,
- "note": "consistency.mjs gave no report (exit 1: Error: No Chrome, Edge or Chromium found; set CHROME_PATH.); check.mjs could not run (exit 2: no Chrome found (set CHROME_PATH))",
- "at": "2026-11-30T17:09:07.544Z"
+ "warnCount": 18,
+ "at": "2026-11-30T17:47:33.773Z",
+ "openTold": true
 }

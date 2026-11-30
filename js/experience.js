@@ -3,25 +3,13 @@
 import Lenis from '../assets/vendor/lenis/lenis.mjs';
 
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
-const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
 const nav = document.querySelector('.nav');
-const hero = document.querySelector('.hero__window');
 let lenis = null;
 let frame = 0;
 let lastScroll = window.scrollY;
-let revealObserver;
-const animations = new Set();
-const revealed = new WeakSet();
 
-function drawScroll(scroll, velocity = 0) {
-  if (!nav) return;
-  nav.classList.toggle('is-scrolled', scroll > 24);
-  // Keep the nav available when its menu or keyboard focus is inside it.
-  nav.classList.toggle('is-retreating', scroll > innerHeight && velocity > 1.5 && !nav.matches(':focus-within, .is-open, :hover'));
-  if (hero && !motion.matches && innerWidth >= 1024) {
-    const progress = Math.min(Math.max(scroll / innerHeight, 0), 1);
-    hero.style.setProperty('--hero-progress', progress.toFixed(3));
-  }
+function drawScroll(scroll) {
+  nav?.classList.toggle('is-scrolled', scroll > 24);
 }
 function tick(time) {
   lenis?.raf(time);
@@ -31,7 +19,7 @@ function startScroll() {
   if (motion.matches || lenis) return;
   lenis = new Lenis({ lerp: 0.08, orientation: 'vertical', gestureOrientation: 'vertical',
     smoothWheel: true, autoRaf: false, anchors: false, allowNestedScroll: true });
-  lenis.on('scroll', ({ scroll, velocity }) => drawScroll(scroll, velocity));
+  lenis.on('scroll', ({ scroll }) => drawScroll(scroll));
   if (nav?.classList.contains('is-open')) lenis.stop();
   frame = requestAnimationFrame(tick);
 }
@@ -40,8 +28,6 @@ function stopScroll() {
   frame = 0;
   lenis?.destroy();
   lenis = null;
-  hero?.style.removeProperty('--hero-progress');
-  nav?.classList.remove('is-retreating');
 }
 function nativeScroll() {
   const scroll = window.scrollY;
@@ -58,7 +44,7 @@ if (nav) new MutationObserver(() => {
   const open = nav.classList.contains('is-open');
   if (open === drawerOpen) return;
   drawerOpen = open;
-  if (open) { nav.classList.remove('is-retreating'); lenis?.stop(); }
+  if (open) lenis?.stop();
   else lenis?.start();
 }).observe(nav, { attributes: true, attributeFilter: ['class'] });
 
@@ -103,51 +89,10 @@ addEventListener('popstate', () => requestAnimationFrame(() => {
   scrollToTarget(target, true);
 }));
 
-// One-shot section entrances animate semantic chunks, not interactive panels or their controls.
-function setupReveals() {
-  if (motion.matches || !('IntersectionObserver' in window)) return;
-  revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
-    if (!entry.isIntersecting) return;
-    revealObserver.unobserve(entry.target);
-    revealed.add(entry.target);
-    const curtain = entry.target.classList.contains('closing__cta');
-    const anim = entry.target.animate([
-      { opacity: 0, transform: 'translateY(18px)', ...(curtain ? { clipPath: 'inset(0 0 18% 0)' } : {}) },
-      { opacity: 1, transform: 'translateY(0)', ...(curtain ? { clipPath: 'inset(0)' } : {}) }
-    ], { duration: 650, easing: 'cubic-bezier(.22,1,.36,1)' });
-    animations.add(anim);
-    anim.finished.catch(() => {}).finally(() => animations.delete(anim));
-  }), { threshold: 0.12 });
-  document.querySelectorAll('#thesis .split__text, #services .section-head, #services .card, #demo .section-head, #industries .split__text, #method .section-head, #questions .section-head, #security .split__text, #book .split__text, .closing__cta').forEach(el => { if (!revealed.has(el)) revealObserver.observe(el); });
-}
-setupReveals();
+// Respect preference changes without reloading the page.
 motion.addEventListener('change', () => {
-  revealObserver?.disconnect();
-  animations.forEach(anim => anim.cancel());
-  animations.clear();
   if (motion.matches) stopScroll();
-  else { startScroll(); setupReveals(); }
+  else startScroll();
 });
-
-// Pointer feedback is decorative, bounded and disabled for touch/reduced motion.
-if (finePointer.matches) {
-  document.querySelectorAll('#services .panel, #thesis .panel, #security .panel').forEach(panel => {
-    panel.addEventListener('pointermove', e => {
-      if (motion.matches) return;
-      const rect = panel.getBoundingClientRect();
-      panel.style.setProperty('--spot-x', `${e.clientX - rect.left}px`);
-      panel.style.setProperty('--spot-y', `${e.clientY - rect.top}px`);
-    }, { passive: true });
-  });
-  document.querySelectorAll('.hero__c .btn, .closing__cta .btn').forEach(button => {
-    button.addEventListener('pointermove', e => {
-      if (motion.matches) return;
-      const r = button.getBoundingClientRect();
-      button.style.setProperty('--mag-x', `${((e.clientX - r.left) / r.width - .5) * 5}px`);
-      button.style.setProperty('--mag-y', `${((e.clientY - r.top) / r.height - .5) * 4}px`);
-    }, { passive: true });
-    button.addEventListener('pointerleave', () => { button.style.removeProperty('--mag-x'); button.style.removeProperty('--mag-y'); });
-  });
-}
-addEventListener('pagehide', () => { stopScroll(); revealObserver?.disconnect(); });
-addEventListener('pageshow', e => { if (e.persisted) { startScroll(); setupReveals(); } });
+addEventListener('pagehide', stopScroll);
+addEventListener('pageshow', e => { if (e.persisted) startScroll(); });
