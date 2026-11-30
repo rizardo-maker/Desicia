@@ -1,4 +1,4 @@
-/* DESICIA demo workspace: three click-driven views (no timed loops, nothing starts on scroll).
+/* DECISIA demo workspace: three click-driven views (no timed loops, nothing starts on scroll).
    - Data pipeline: "Run pipeline" resets the steps and plays sources -> ingest -> validate -> features -> forecast
      once (about 2 s), then holds the finished picture. Reduced motion: the states change at once.
    - Automation run: Approve / Reject answer the waiting step; "Replay run" puts it back to waiting.

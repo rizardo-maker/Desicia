@@ -1,4 +1,4 @@
-# DESICIA website: build report
+# DECISIA website: build report
 
 Branch `arena/d954650d-desicia`. Site at the repo root (moved from `projects/desicia/site/` on 27 Nov 2026 for Vercel). Supporting documents: `BRIEF.md`,
 `research/COMPETITORS.md`, `SCRIPT.md` (all page copy, written before any design), `PRODUCT.md`, `DESIGN.md`,
@@ -23,7 +23,7 @@ transformation firms. Full teardown in `research/COMPETITORS.md`.
 
 ## 2. Positioning
 
-**DESICIA: enterprise AI, from data to action.** One team builds the forecasts, the automations and the process
+**DECISIA: enterprise AI, from data to action.** One team builds the forecasts, the automations and the process
 changes, inside the client's own cloud.
 
 There is no proof yet, so trust rests on commitments a buyer can check and put in a contract:
@@ -89,14 +89,14 @@ Proof section later, when they exist.
   the footer leading, the tab hover and two headings. A new build re-checked that code:
   - Round 1 flagged two headings that did not name the category; both were fixed. The thesis heading became
     "Where AI and analytics projects stall", and the FAQ question became "…Can we start in week 1?".
-  - Round 2 flagged the `<title>` not matching the h1. It became "DESICIA: Enterprise AI, data analytics and
+  - Round 2 flagged the `<title>` not matching the h1. It became "DECISIA: Enterprise AI, data analytics and
     automation".
   - Round 3 ended **`GATE: OPEN 1`** (rounds used up).
 - **The one open FAIL is a checker artefact, verified on the crop:**
 
   | Check | Target | Why it is false |
   |---|---|---|
-  | contrast (390) | `div.dg-node.dg-node--core-pill > span.dg-label` "DESICIA" | The label is light text on its own dark gradient pill (about 17:1). At that scroll stop the fixed mobile "Book a call" bar covers the pill. The checker's ground lookup skips fixed layers, but its text-hidden screenshot does not, so it compares white text with the bar's paper (1.1:1). The same artefact caused build 1's gantt-name "2.7:1" (ink over the bar's green button). |
+  | contrast (390) | `div.dg-node.dg-node--core-pill > span.dg-label` "DECISIA" | The label is light text on its own dark gradient pill (about 17:1). At that scroll stop the fixed mobile "Book a call" bar covers the pill. The checker's ground lookup skips fixed layers, but its text-hidden screenshot does not, so it compares white text with the bar's paper (1.1:1). The same artefact caused build 1's gantt-name "2.7:1" (ink over the bar's green button). |
 
   The waiver is in `.taste-skill/waivers.json`. It was not applied in the last round because its first
   target string carried a trailing " [390]" that the gate does not print. The target has since been corrected,
@@ -178,7 +178,7 @@ notes and the unused kit media out of the upload. In Project Settings → Enviro
     function log.
   - With `SMTP_HOST` set (see `.env.example`: CONTACT_TO, CONTACT_FROM, SMTP_HOST/PORT/SECURE/USER/PASS) the
     request is also emailed.
-  - Set `CONTACT_TO` to the real inbox before launch. `hello@desicia.example` is a placeholder.
+  - Set `CONTACT_TO` to the real inbox before launch. `hello@decisia.example` is a placeholder.
 - **Security headers:** a strict CSP (self only, fonts self-hosted).
 - **SEO:** title and description, Open Graph with `share.png` (1200×630), JSON-LD ProfessionalService, `robots.txt`,
   plus privacy, terms and 404 pages.

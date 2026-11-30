@@ -1,4 +1,4 @@
-# Skill routing — DESICIA
+# Skill routing — DECISIA
 
 > One `node .claude/skills/opendesign/find.mjs "<job>"` search per job; taste-skill governs UI/UX decisions and
 > validation; impeccable governs colour, type and polish.
