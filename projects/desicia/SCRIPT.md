@@ -1,4 +1,4 @@
-# Website script — DESICIA
+# Website script — DECISIA
 
 > Phase 2. Written before any design or code. Every word below ships as written (the page is built from this file).
 > Rules applied: taste `copy.md`, `copy-voice.md`, `copy-tells.md`, `sections.md`; open-design `copywriting`
@@ -22,7 +22,7 @@
 ```
 Voice: technical and dry, with proof (copy-registers 2), tuned for executives
 Pairs: exact, not cold; sure, not loud
-Person: "you" for what the buyer gets, "we" for the work, DESICIA as the subject of claims
+Person: "you" for what the buyer gets, "we" for the work, DECISIA as the subject of claims
 Sentences: 8 to 18 words; one longer one per section where it explains
 Humour: none, except one dry line in the form microcopy
 House words: decision, system, production, your cloud, approve, measure (same word every time)
@@ -30,7 +30,7 @@ Never: transform/unlock/revolutionize/synergy/seamless/robust/powerful, virtue w
 ```
 
 ## Narrative arc
-What is this → why projects like it fail → what DESICIA builds → see it work → is it for my industry → how it runs →
+What is this → why projects like it fail → what DECISIA builds → see it work → is it for my industry → how it runs →
 the questions I would ask → is it safe and fair → book a call.
 
 ## Sitemap (screens at 1440 × 900)
@@ -41,7 +41,7 @@ the questions I would ask → is it safe and fair → book a call.
 | 3 | services | The 3 pillars | Analytics, automation, transformation | Three open cards, each with its own UI: forecast chart, automation run log, migration board | 1 |
 | 4 | demo | Live capability showcase | Operate a working system | Dark band; tabs: Data pipeline · Automation run · Value estimate (calculator) | 1 |
 | 5 | industries | Use cases | Where we build first, by industry | Rows table + hub diagram of systems we connect | 1 |
-| 6 | method | How DESICIA delivers | 12 weeks to production, then operate | Gantt timeline across the wrap + four steps | 1 |
+| 6 | method | How DECISIA delivers | 12 weeks to production, then operate | Gantt timeline across the wrap + four steps | 1 |
 | 7 | questions | FAQ (calm) | The six questions buyers ask | none (FAQ) | 1 |
 | 8 | security | Security, ownership, terms (trust) | What you get in writing | Commitments list + audit log window | 1 |
 | 9 | book | Consultation | Book a call | Form + what happens next | 1 |
@@ -50,19 +50,19 @@ the questions I would ask → is it safe and fair → book a call.
 ## Copy
 
 ### Head
-- Title: `DESICIA: Enterprise AI, data analytics and automation`
-- Description: `DESICIA builds forecasting, automation and the process change around them, inside your cloud, with a first system in production in 12 weeks.`
+- Title: `DECISIA: Enterprise AI, data analytics and automation`
+- Description: `DECISIA builds forecasting, automation and the process change around them, inside your cloud, with a first system in production in 12 weeks.`
 
 ### Nav
-Wordmark **DESICIA** · Services · Demo · Industries · Method · Security · [Book a call]
+Wordmark **DECISIA** · Services · Demo · Industries · Method · Security · [Book a call]
 Services panel: Data analytics — "Forecasts and answers from your data" · Automation — "Agents that act inside your systems" · Transformation — "New processes your teams can run"
 
 ### 1 · Hero
 - Pill (link to #method): `First system live in 12 weeks` · `See the plan`
 - H1: **Enterprise AI, from data to action**
-- Sub-line: `DESICIA builds the forecasts, the automations and the process changes that turn your company data into decisions people approve and systems carry out.`
+- Sub-line: `DECISIA builds the forecasts, the automations and the process changes that turn your company data into decisions people approve and systems carry out.`
 - Buttons: [Book a call] [See the live demo]
-- Window (aria): "DESICIA console flagging a stockout risk, proposing a purchase order and waiting for approval"
+- Window (aria): "DECISIA console flagging a stockout risk, proposing a purchase order and waiting for approval"
   - Bar: `Operations console` · `Rotterdam DC` · `SAP · Snowflake`
   - Signals list: `Stockout risk · SKU 4471` 09:12 · `Invoice mismatch · 3 suppliers` 08:57 · `Churn risk · 12 accounts` 08:31
   - Thread: Signal `SKU 4471 will run out at Rotterdam DC in 9 days.` → tool line `Read 26 weeks of sales, 14 open orders and supplier lead times` → proposal `Raise PO 88213: 1,200 units, €18,420, arrives in 6 days. Stock stays above 2 weeks of cover.` → actions `Approve` `Edit`
@@ -74,11 +74,11 @@ Services panel: Data analytics — "Forecasts and answers from your data" · Aut
   - `No owner for the decision` — `Nobody agreed who acts on the forecast, or by when.`
   - `No path into the systems` — `The output stops at a chart and never reaches SAP, Salesforce or the ticket queue.`
   - `No measure of success` — `Nobody wrote down the number that would prove it worked.`
-- Closing line: `DESICIA builds all four steps as one system: data, decision, action, measurement.`
+- Closing line: `DECISIA builds all four steps as one system: data, decision, action, measurement.`
 - Diagram alt: "Sales, stock and customer data flow from Snowflake, SAP and Salesforce into one forecast, which posts a decision to Slack, raises an order in SAP and updates the CFO report."
 
 ### 3 · Services (id services)
-- H2: **What DESICIA builds.** <muted>One team for all three, so nothing is lost between them.</muted>
+- H2: **What DECISIA builds.** <muted>One team for all three, so nothing is lost between them.</muted>
 - Card 1 — H3 `Forecasts demand, risk and cash` — `Forecasting on your warehouse, with the drivers behind each number shown to the people who decide.` UI: weekly demand chart, actual vs forecast with range, "Drivers: promotions, lead time, weather".
 - Card 2 — H3 `Automates work across systems` — `Agents read, decide within limits you set and write back to SAP, Dynamics 365, Salesforce or ServiceNow.` UI: run log with five steps and an approval.
 - Card 3 — H3 `Rebuilds processes around them` — `We redesign the process, retire the manual steps and train the team that runs it after us.` UI: migration board: Legacy / Parallel run / Live.
@@ -148,9 +148,9 @@ Services panel: Data analytics — "Forecasts and answers from your data" · Aut
   - Under form: `We reply within one working day.` (= the one response-time promise, worded the same everywhere)
 
 ### 10 · Footer close (id contact)
-- H2: **Book a call with DESICIA**
+- H2: **Book a call with DECISIA**
 - Line: `Bring one decision. Leave with a written scope within a week.`
 - Big button: [Book a call] → #book
 - Lede: `AI analytics, automation and process change for enterprise operations. Remote-first.`
 - Columns: Services (Data analytics, Automation, Transformation) · Company (Method, Security, Questions) · Contact (Book a call → #book, Demo)
-- Legal: `© 2026 DESICIA` · Privacy · Terms
+- Legal: `© 2026 DECISIA` · Privacy · Terms

@@ -1,6 +1,6 @@
-# DESICIA
+# DECISIA
 
-The DESICIA website (enterprise AI, data analytics and automation) lives at the root of this repo: a static page
+The DECISIA website (enterprise AI, data analytics and automation) lives at the root of this repo: a static page
 plus one serverless contact endpoint, ready for Vercel.
 
 ```

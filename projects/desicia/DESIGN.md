@@ -1,4 +1,4 @@
-# Design system — DESICIA
+# Design system — DECISIA
 
 > Phase 3. Colour by impeccable `colorize` (Persuade mode: colour may own regions; roles, not swatches), type by
 > impeccable `typeset` + taste `start.mjs types`, mechanics by taste `system.md` / `layout-v4.md`, floor by

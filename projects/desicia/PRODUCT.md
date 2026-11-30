@@ -21,7 +21,7 @@ and the static part works from any CDN.
 
 ## Product Purpose
 
-DESICIA sells three services: AI data analytics (raw enterprise data → real-time decisions, forecasts, executive
+DECISIA sells three services: AI data analytics (raw enterprise data → real-time decisions, forecasts, executive
 clarity), AI automations (reliable workflow orchestration across ops, sales, finance and engineering) and end-to-end
 AI transformation (modernising legacy processes, systems and teams). The site's success = booked calls from
 qualified enterprise buyers.
@@ -49,7 +49,7 @@ Snowflake / Databricks / Microsoft Fabric / SAP / Dynamics 365 / Salesforce / Se
 
 ## Brand Commitments
 
-- Name only: DESICIA, in capitals. Colours and fonts delegated.
+- Name only: DECISIA, in capitals. Colours and fonts delegated.
 - Banned: "revolutionize", "unlock the power of AI", "synergy"; purple-blue gradients, glowing AI brains, cards in
   cards; stock photos and placeholder boxes.
 

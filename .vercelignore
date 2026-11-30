@@ -20,3 +20,6 @@ skills.lock.json
 assets/photos
 assets/objects
 assets/scenes
+
+# Video source and renders are stored in Git but are not part of the deployed site.
+video
